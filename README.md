@@ -1,6 +1,6 @@
 # Hi, I'm Atakan Yalçıngediz
 
-**M.Sc. Engineer | Data & BI Analytics | Performance Marketing | Project Management | **
+**M.Sc. Engineer | Data & BI Analytics | Performance Marketing | Project Management**
 
 I focus on turning raw data into actionable business decisions through SQL, Power BI, Excel, and Google Analytics 4. Currently building data-driven analytics and acquisition case studies based in İzmir, Türkiye.
 
